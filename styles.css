@@ -1,0 +1,277 @@
+:root {
+    --fondo: #0f172a;
+    --texto-principal: #ffffff;
+    --texto-secundario: #94a3b8;
+    --acento: #7c3aed;
+    --acento-hover: #6d28d9;
+    --card-bg: #1e293b;
+}
+
+/* Reset basico */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: var(--fondo);
+    color: var(--texto-principal);
+    line-height: 1.6;
+}
+
+.contenedor {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+/* Header */
+header {
+    padding: 20px 0;
+    border-bottom: 1px solid #334155;
+}
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    font-size: 1.5rem;
+    font-weight: bold;
+}
+
+.logo span {
+    color: var(--acento);
+}
+
+.menu {
+    display: flex;
+    list-style: none;
+    gap: 30px;
+    align-items: center;
+}
+
+.menu a {
+    color: var(--texto-secundario);
+    text-decoration: none;
+    transition: color 0.3s;
+}
+
+.menu a:hover {
+    color: var(--texto-principal);
+}
+
+/* Hero Section */
+.hero {
+    padding: 100px 0;
+}
+
+.hero-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr; /* Dos columnas iguales */
+    gap: 50px;
+    align-items: center;
+}
+
+h1 {
+    font-size: 3.5rem;
+    line-height: 1.1;
+    margin-bottom: 20px;
+}
+
+h1 span {
+    color: var(--acento);
+}
+
+.hero-texto p {
+    font-size: 1.2rem;
+    color: var(--texto-secundario);
+    margin-bottom: 30px;
+}
+
+/* Botones */
+.btn-primario {
+    background-color: var(--acento);
+    color: var(--texto-boton-primario);
+    padding: 12px 25px;
+    text-decoration: none;
+    border-radius: 8px;
+    font-weight: bold;
+    margin-right: 15px;
+    display: inline-block;
+}
+
+.btn-secundario {
+    border: 1px solid var(--texto-secundario);
+    color: var(--texto-boton-secundario);
+    padding: 12px 25px;
+    text-decoration: none;
+    border-radius: 8px;
+    display: inline-block;
+}
+
+/* Mockup de la App (Un cuadro simple por ahira */
+.mockup-app {
+    width: 100%;
+    height: 400px;
+    background: linear-gradient(45deg, #1e293b, #334155);
+    border-radius: 20px;
+    border: 4px solid #475569;
+}
+
+/* Contenedor del grid */
+.grid-features {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 30px;
+    margin-top: 50px;
+}
+
+/* Estilo de cada tarjeta */
+.card {
+    background-color: var(--card-bg);
+    padding: 40px;
+    border-radius: 15px;
+    text-align: center;
+    transition: transform 0.3s ease, border 0.3s ease;
+    border: 1px solid transparent;
+}
+
+/* Efecto al pasar el mouse */
+.card:hover {
+    transform: translateY(-10px);
+    border: 1px solid var(--acento);
+}
+
+.icono {
+    font-size: 3rem;
+    margin-bottom: 20px;
+    display: block;
+}
+
+.card h3 {
+    margin-bottom: 15px;
+    font-size: 1.5rem;
+}
+
+.card p {
+    color: var(--texto-secundario);
+}
+
+/* Titulo de la sección */
+.titulo-seccion {
+    text-align: center;
+    font-size: 2.5rem;
+    margin-top: 80px;
+}
+
+.grid-precios {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 30px;
+    margin-top: 50px;
+    align-items: center;
+}
+
+.card-precio {
+    background-color: var(--card-bg);
+    padding: 40px;
+    border-radius: 20px;
+    text-align: center;
+    border: 1px solid #334155;
+    position: relative;
+}
+
+/* Estilo para la tarjeta destacada (PRO) */
+.card-precio.destacado {
+    border: 2px solid var(--acento);
+    transform: scale(1.05);
+    box-shadow: 0 10px 30px rgba(124, 58, 237, 0.2);
+}
+
+.etiqueta {
+    position: absolute;
+    top: -15px;
+    left: 50%;
+    transform: translateX(-50%);
+    background-color: var(--acento);
+    color: white;
+    padding: 5px 15px;
+    border-radius: 20px;
+    font-size: 0.8rem;
+    font-weight: bold;
+}
+
+.monto {
+    font-size: 3rem;
+    font-weight: bold;
+    margin: 20px 0;
+}
+
+.monto span {
+    font-size: 1rem;
+    color: var(--texto-secundario);
+}
+
+.card-precio ul {
+    list-style: none;
+    text-align: left;
+    margin-bottom: 30px;
+}
+
+.card-precio ul li {
+    margin-bottom: 10px;
+    color: var(--texto-secundario);
+}
+
+/* Ajuste de botones dentro de las tarjetas */
+.card-precio .btn-primario,
+.card-precio .btn-secundario {
+    display: block;
+    width: 100%;
+    margin-right: 0;
+}
+
+/* Clase qie aplicaremos con Javascript para el Modo Claro */
+body.light-mode {
+    --fondo: #f8fafc;
+    --texto-principal: #0f172a;
+    --texto-secundario: #475569;
+    --card-bg: #ffffff;
+    --header-border: #e2e8f0;
+    --texto-boton-secundario: #0f172a;
+}
+
+/* Ajuste para que el header cambie de borde en modo claro */
+body.light-mode header {
+    border-bottom: 1px solid var(--header-border);
+}
+
+/* Ajuste para las tarjetas en modo claro para que tenga una sombra mas suave */
+body.light-mode .card,
+body.light-mode .card-precio {
+    box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1);
+    border: 1px solid #e2e8f0;
+}
+
+body.light-mode .btn-secundario {
+    border-color: #cbd5e1; /* Un gris más suave para el borde en modo claro */
+}
+
+/* Clase inicial: invisible y un poco más abajo */
+.revelar {
+    opacity: 0;
+    transform: translateY(30px);
+    transition: all 0.8s ease-out;
+}
+
+/* Clase activa: visible y en su posición original */
+.revelar.activo {
+    opacity: 1;
+    transform: translateY(0);
+}
+
